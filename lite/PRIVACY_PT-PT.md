@@ -4,14 +4,14 @@ layout: lite
 
 # Política de privacidade do sName2Date
 
-Atualizado em: 2026-09-25
+Atualizado em: 2026-10-23
 
 Esta política de privacidade aplica-se ao sName2Date e ao sName2Date Lite.
 
 ## Em resumo
 
 O sName2Date **não** recolhe, não guarda e não transmite quaisquer dados pessoais. A
-aplicação funciona exclusivamente no seu Mac e não estabelece qualquer ligação à Internet.
+aplicação funciona exclusivamente no seu Mac ou PC com Windows e não estabelece qualquer ligação à Internet.
 
 ## Que dados a aplicação trata
 
@@ -57,6 +57,28 @@ ficheiros, como PDF ou texto, nunca surge nenhum. Se já existir aí um ficheiro
 proveniente, nesse caso, de outro programa de imagem —, a data de captura nele contida é
 atualizada também, para que o ficheiro e o seu acompanhante não digam coisas diferentes. O que
 a aplicação não entende nesse ficheiro fica intacto.
+
+## No Windows
+
+As secções acima descrevem o Mac. No Windows, o sName2Date e o sName2Date Lite guardam o seguinte exclusivamente de
+forma local, na pasta de dados da aplicação (`%LOCALAPPDATA%\Packages\<pacote>\LocalState` e `Settings`):
+
+- **Definições** num ficheiro `config.json` e **a posição da janela.**
+- **Um registo da aplicação** para a procura de erros (pasta `Logs`) e, após um erro inesperado, **um registo de
+  erros** (`fehler.log`). Ambos são eliminados ao fim de sete dias e ficam no seu PC.
+- **A cache da janela de ajuda** (WebView2).
+
+Tudo isto é removido quando desinstala a aplicação.
+
+Também no Windows, a aplicação só escreve nos ficheiros e pastas que selecionar: a data de captura (EXIF, XMP ou
+QuickTime), se assim o quiser um novo nome de ficheiro e — onde um formato não pode conter uma data de captura — um
+ficheiro acompanhante XMP ao lado ou apenas a data de criação e de modificação. A aplicação não estabelece ligações
+de rede, não usa serviços de análise e não apresenta publicidade.
+
+## Microsoft Store
+
+No Windows, a compra (sName2Date), a transferência e as atualizações são feitas através da Microsoft Store; aplica-se
+a declaração de privacidade da Microsoft. O sName2Date Lite é gratuito.
 
 ## Sem transmissão, sem análise
 

@@ -4,14 +4,14 @@ layout: lite
 
 # Politique de confidentialité de sName2Date
 
-Mise à jour : 2026-09-25
+Mise à jour : 2026-10-23
 
 Cette politique de confidentialité s’applique à sName2Date et à sName2Date Lite.
 
 ## En bref
 
 sName2Date ne collecte, n'enregistre et ne transmet **aucune** donnée personnelle. L'app
-travaille exclusivement sur votre Mac et n'établit aucune connexion à Internet.
+travaille exclusivement sur votre Mac ou votre PC Windows et n'établit aucune connexion à Internet.
 
 ## Quelles données l'app traite
 
@@ -59,6 +59,28 @@ fichiers, par exemple PDF ou texte, il n'en est jamais créé. Si un fichier ann
 déjà — il provient alors d'un autre logiciel de photo —, sa date de prise de vue est mise à
 jour elle aussi, afin que le fichier et son annexe ne disent pas des choses différentes. Ce
 que l'app n'y comprend pas reste intact.
+
+## Sous Windows
+
+Les sections ci-dessus décrivent le Mac. Sous Windows, sName2Date et sName2Date Lite enregistrent les éléments
+suivants exclusivement en local, dans le dossier de données de l’app (`%LOCALAPPDATA%\Packages\<paquet>\LocalState` et `Settings`) :
+
+- **Les réglages** dans un fichier `config.json` et **la position de la fenêtre.**
+- **Un journal de l’app** pour la recherche d’erreurs (dossier `Logs`) et, après une erreur inattendue, **un journal
+  des erreurs** (`fehler.log`). Tous deux sont supprimés au bout de sept jours et restent sur votre PC.
+- **Le cache de la fenêtre d’aide** (WebView2).
+
+Tout cela est supprimé lorsque vous désinstallez l’app.
+
+Sous Windows aussi, l’app n’écrit que dans les fichiers et dossiers que vous sélectionnez : la date de prise de vue
+(EXIF, XMP ou QuickTime), sur demande un nouveau nom de fichier et — lorsqu’un format ne peut pas contenir de date de
+prise de vue — un fichier annexe XMP à côté ou uniquement la date de création et de modification. L’app n’établit
+aucune connexion réseau, n’utilise aucun service d’analyse et n’affiche aucune publicité.
+
+## Microsoft Store
+
+Sous Windows, l’achat (sName2Date), le téléchargement et les mises à jour passent par le Microsoft Store ; la
+déclaration de confidentialité de Microsoft s’y applique. sName2Date Lite est gratuite.
 
 ## Aucune transmission, aucune analyse
 
