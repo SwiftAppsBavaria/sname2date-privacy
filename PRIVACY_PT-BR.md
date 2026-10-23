@@ -1,13 +1,13 @@
 # Política de Privacidade do sName2Date
 
-Situação: 2026-09-25
+Situação: 2026-10-23
 
 Esta Política de Privacidade vale para o sName2Date e para o sName2Date Lite.
 
 ## Resumo
 
 O sName2Date **não** coleta, armazena nem transmite dados pessoais. O aplicativo funciona
-exclusivamente no seu Mac e não estabelece nenhuma conexão com a internet.
+exclusivamente no seu Mac ou PC com Windows e não estabelece nenhuma conexão com a internet.
 
 ## Quais dados o aplicativo processa
 
@@ -53,6 +53,28 @@ texto, nunca surge um. Se já houver ali um arquivo acompanhante — ele vem, ne
 programa de imagem —, a data de captura dele é atualizada junto, para que arquivo e
 acompanhante não digam coisas diferentes. O que o aplicativo não entende ali permanece
 intocado.
+
+## No Windows
+
+As seções acima descrevem o Mac. No Windows, o sName2Date e o sName2Date Lite guardam o seguinte exclusivamente de
+forma local, na pasta de dados do aplicativo (`%LOCALAPPDATA%\Packages\<pacote>\LocalState` e `Settings`):
+
+- **Configurações** em um arquivo `config.json` e **a posição da janela.**
+- **Um registro do aplicativo** para localizar falhas (pasta `Logs`) e, após um erro inesperado, **um registro de
+  erros** (`fehler.log`). Os dois são excluídos depois de sete dias e ficam no seu PC.
+- **O cache da janela de ajuda** (WebView2).
+
+Tudo isso é removido quando você desinstala o aplicativo.
+
+Também no Windows o aplicativo só grava nos arquivos e pastas que você seleciona: a data de captura (EXIF, XMP ou
+QuickTime), se você quiser um novo nome de arquivo e — onde um formato não pode conter uma data de captura — um
+arquivo acompanhante XMP ao lado ou apenas a data de criação e de modificação. O aplicativo não faz conexões de rede,
+não usa serviços de análise e não exibe publicidade.
+
+## Microsoft Store
+
+No Windows, a compra (sName2Date), o download e as atualizações são feitos pela Microsoft Store; para isso vale a
+declaração de privacidade da Microsoft. O sName2Date Lite é gratuito.
 
 ## Nenhum repasse, nenhuma análise
 

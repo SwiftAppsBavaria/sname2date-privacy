@@ -1,13 +1,13 @@
 # Informativa sulla privacy di sName2Date
 
-Aggiornamento: 2026-09-25
+Aggiornamento: 2026-10-23
 
 Questa informativa si applica sia a sName2Date sia a sName2Date Lite.
 
 ## In breve
 
 sName2Date **non** raccoglie, non memorizza e non trasmette dati personali. L'app lavora
-esclusivamente sul tuo Mac e non stabilisce alcuna connessione a internet.
+esclusivamente sul tuo Mac o PC Windows e non stabilisce alcuna connessione a internet.
 
 ## Quali dati elabora l'app
 
@@ -53,6 +53,28 @@ testo, non ne nasce mai uno. Se lì si trova già un file di accompagnamento —
 da un altro programma per immagini —, la sua data di scatto viene aggiornata insieme,
 affinché il file e il suo accompagnatore non dicano cose diverse. Ciò che l'app non
 comprende al suo interno resta intatto.
+
+## Su Windows
+
+Le sezioni precedenti descrivono il Mac. Su Windows, sName2Date e sName2Date Lite salvano quanto segue
+esclusivamente in locale, nella cartella dati dell’app (`%LOCALAPPDATA%\Packages\<pacchetto>\LocalState` e `Settings`):
+
+- **Le impostazioni** in un file `config.json` e **la posizione della finestra.**
+- **Un registro dell’app** per la ricerca degli errori (cartella `Logs`) e, dopo un errore imprevisto, **un registro
+  degli errori** (`fehler.log`). Entrambi vengono eliminati dopo sette giorni e restano sul tuo PC.
+- **La cache della finestra di aiuto** (WebView2).
+
+Tutto questo viene rimosso quando disinstalli l’app.
+
+Anche su Windows l’app scrive solo nei file e nelle cartelle che selezioni tu: la data di scatto (EXIF, XMP o
+QuickTime), su richiesta un nuovo nome del file e — dove un formato non può contenere una data di scatto — un file di
+accompagnamento XMP accanto oppure soltanto la data di creazione e di modifica. L’app non stabilisce connessioni di
+rete, non usa servizi di analisi e non mostra pubblicità.
+
+## Microsoft Store
+
+Su Windows, acquisto (sName2Date), download e aggiornamenti passano attraverso il Microsoft Store; per questi vale
+l’informativa sulla privacy di Microsoft. sName2Date Lite è gratuita.
 
 ## Nessuna trasmissione, nessuna analisi
 

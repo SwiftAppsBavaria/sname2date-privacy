@@ -1,13 +1,13 @@
 # Política de privacidad de sName2Date
 
-Actualizado: 2026-09-25
+Actualizado: 2026-10-23
 
 Esta política de privacidad se aplica a sName2Date y a sName2Date Lite.
 
 ## Resumen
 
 sName2Date **no** recopila, almacena ni transmite datos personales. La app funciona
-exclusivamente en tu Mac y no establece ninguna conexión a internet.
+exclusivamente en tu Mac o PC con Windows y no establece ninguna conexión a internet.
 
 ## Qué datos procesa la app
 
@@ -53,6 +53,28 @@ PDF o texto, nunca se crea ninguno. Si allí ya hay un archivo acompañante —p
 entonces de otro programa de imagen—, su fecha de captura se actualiza también, para que el
 archivo y su acompañante no digan cosas distintas. Lo que la app no entiende dentro de él
 queda intacto.
+
+## En Windows
+
+Los apartados anteriores describen el Mac. En Windows, sName2Date y sName2Date Lite guardan lo siguiente
+exclusivamente de forma local, en la carpeta de datos de la app (`%LOCALAPPDATA%\Packages\<paquete>\LocalState` y `Settings`):
+
+- **Los ajustes** en un archivo `config.json` y **la posición de la ventana.**
+- **Un registro de la app** para localizar fallos (carpeta `Logs`) y, tras un error inesperado, **un registro de
+  errores** (`fehler.log`). Ambos se eliminan a los siete días y se quedan en tu PC.
+- **La caché de la ventana de ayuda** (WebView2).
+
+Todo ello se elimina cuando desinstalas la app.
+
+También en Windows la app solo escribe en los archivos y carpetas que tú seleccionas: la fecha de captura (EXIF, XMP
+o QuickTime), si lo deseas un nuevo nombre de archivo y —donde un formato no puede contener una fecha de captura— un
+archivo acompañante XMP a su lado o solo la fecha de creación y de modificación. La app no establece conexiones de
+red, no usa servicios de analítica y no muestra publicidad.
+
+## Microsoft Store
+
+En Windows, la compra (sName2Date), la descarga y las actualizaciones se gestionan a través de Microsoft Store; para
+ello se aplica la declaración de privacidad de Microsoft. sName2Date Lite es gratuita.
 
 ## Sin cesión de datos, sin analítica
 

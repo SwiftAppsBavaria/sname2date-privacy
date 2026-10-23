@@ -1,13 +1,13 @@
 # Privacy Policy for sName2Date
 
-Last updated: 2026-09-25
+Last updated: 2026-10-23
 
 This policy applies to both sName2Date and sName2Date Lite.
 
 ## In brief
 
 sName2Date collects, stores and transmits **no** personal data. The app works entirely on
-your Mac and never connects to the internet.
+your Mac or Windows PC and never connects to the internet.
 
 ## What data the app processes
 
@@ -52,6 +52,28 @@ programs read as well. ⌘Z removes it again. Next to other files, such as PDF o
 never created. If a sidecar file is already there — it then comes from another image
 program — its capture date is updated as well, so that the file and its sidecar do not say
 different things. Whatever the app does not understand inside it stays untouched.
+
+## On Windows
+
+The sections above describe the Mac. On Windows, sName2Date and sName2Date Lite store the following exclusively
+locally, in the app’s data folder (`%LOCALAPPDATA%\Packages\<package>\LocalState` and `Settings`):
+
+- **Settings** in a file `config.json`, and **the window position.**
+- **An app log** for troubleshooting (folder `Logs`) and, after an unexpected error, **an error log**
+  (`fehler.log`). Both are deleted after seven days and stay on your PC.
+- **The cache of the help window** (WebView2).
+
+All of this is removed when you uninstall the app.
+
+On Windows, too, the app writes only to the files and folders you select: the capture date (EXIF, XMP or QuickTime),
+a new file name if you want one, and — where a format cannot hold a capture date — an XMP sidecar file next to it or
+only the creation and modification date. The app makes no network connections, uses no analytics services and shows
+no advertising.
+
+## Microsoft Store
+
+On Windows, purchase (sName2Date), download and updates are handled by the Microsoft Store; Microsoft’s privacy
+statement applies to these. sName2Date Lite is free.
 
 ## No sharing, no analytics
 
